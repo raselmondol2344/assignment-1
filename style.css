@@ -1,8 +1,10 @@
 * {
     margin: 0;
     padding: 0;
-    font-family: "Oswald", sans-serif;
   
+}
+body {
+    font-family: "Inter", sans-serif;
 }
 
 .navigration {
@@ -73,10 +75,10 @@
 }
 
 .eary-acess-div {
-    height:25px;
-    width: 200px;
+    height:20px;
+    width: 230px;
     padding: 3px;
-    margin-left: 170px;
+    margin-left: 150px;
     text-align: center;
     background-color:#FFFFFF;
     color: #30B868;
@@ -110,15 +112,13 @@
     transform-origin: left;
     line-height: 1;
     margin-top: 20px;
-    margin-bottom: 10px;
-    margin-left: 50px;
+    /* margin-bottom: 10px; */
+    margin-left: 10px;
     color: #ffffffa7;
+    
 
 }
 
-.txt2{
-    color: #30B868;
-}
 
 #h2{
     color: #30B868;
@@ -127,18 +127,18 @@
 
 .banner-content p {
     color: #FFFFFF;
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 400;
     margin-left:80px;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
     margin-top: 20px;
   
 }
-
 .btn {
-    margin-left: 90px;
-    
+    margin-left: 130px;
+
 }
+
 
 .btn2 {
     background-color: #30B868;
@@ -149,12 +149,14 @@
     border-radius: 6px;
     cursor: pointer;
     
-
-    
-
 }
 
-.btn3 {
+.btn2:hover {
+    background-color: darkblue;
+    color: white
+}
+
+ .btn3 {
     
     
     height: 44px;
@@ -166,8 +168,79 @@
     background: none;
     border: 1px solid rgb(245, 240, 240);
     color: white;
+   
 }
 
-.btn-text {
-    margin-right: 14px;
+.btn-span{
+    margin-left: 5px;
+}
+
+ .btn3:hover {
+    background-color: #30B868;
+    color: #FFFFFF;
+    border: none;
+
+}
+
+.heading {
+    /* border: 1px solid red; */
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 40px;
+
+}
+
+.heading h2 {
+    font-size: 35px;
+    color: #001931;
+    margin-bottom: 10px;
+    
+}
+.heading p {
+    color: #627238;
+}
+
+.card-item img {
+    background-color: #F95555;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.card-item {
+    /* border: 2px solid red; */
+    display: flex;
+    gap: 20px;
+    margin: 0 auto;
+   margin-left: 80px;
+   margin-right: 80px;
+   margin-bottom: 80px;
+}
+
+.card{
+    /* border: 1px solid black; */
+    text-align: center;
+    height: 200px;
+    width: 322px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0px 50px 0 #0000002e;
+
+    
+
+
+}
+
+.card h4 {
+    color: #001931;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #627238;
+    font-size: 14px;
+  
+    
 }
