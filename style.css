@@ -44,3 +44,130 @@
     color: white;
     
 }
+
+.banner {
+    
+    background-image: url(images/hero-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 1498;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+   
+
+
+}
+
+.banner-content {
+    /* border: 2px solid red; */
+    width: 500px;
+    height: 300px;
+    color: #FFFFFF;
+    padding: 60px; 
+    margin-left:50px;
+  
+}
+
+.eary-acess-div {
+    height:25px;
+    width: 200px;
+    padding: 3px;
+    margin-left: 170px;
+    text-align: center;
+    background-color:#FFFFFF;
+    color: #30B868;
+    border-radius: 50px;
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 15px;
+    gap: 10px;
+    margin-bottom: 10px;
+   
+    
+
+}
+
+.live-text {
+    font-weight: 500;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+.fa-beat-fade {
+    color: #30B868;
+    margin-left: 5px;   
+    
+    
+}
+
+.banner-content h1 {  
+    display: inline-block;
+    transform: scale(1.8);
+    transform-origin: left;
+    line-height: 1;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    margin-left: 50px;
+    color: #ffffffa7;
+
+}
+
+.txt2{
+    color: #30B868;
+}
+
+#h2{
+    color: #30B868;
+   
+}
+
+.banner-content p {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 400;
+    margin-left:80px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+  
+}
+
+.btn {
+    margin-left: 90px;
+    
+}
+
+.btn2 {
+    background-color: #30B868;
+    color: #FFFFFF;
+    height: 44px;
+    width: 164px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    
+
+    
+
+}
+
+.btn3 {
+    
+    
+    height: 44px;
+    width: 164px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 20px;
+    background: none;
+    border: 1px solid rgb(245, 240, 240);
+    color: white;
+}
+
+.btn-text {
+    margin-right: 14px;
+}
