@@ -242,5 +242,58 @@ body {
     color: #627238;
     font-size: 14px;
   
+}
+
+.brain {
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.brain-img img{
     
+    height: 400px;
+    width: 400px;
+    margin-left: 70px;
+}
+
+.brain-content {
+    /* border: 1px solid green; */
+    padding: 20px;
+}
+
+.brain-content #p1 {
+    color: #30B868;
+    margin-bottom: 8px;
+
+}
+
+.brain-content h3{
+    font-size: 30px;
+    color: #001931;
+    margin-bottom: 8px;
+}
+
+.brain-content p {
+    font-size: 14px;
+    color: #627238;
+    margin-bottom: 15px;
+}
+
+.brain-content ul {
+    list-style: none;
+    
+}
+
+.brain-content ul li {
+    margin-left: 3px;
+    font-size: 14px;
+    color: #001931;
+}
+
+.brain-content ul li img {
+    height: 10px;
+    width: 10px;
+    margin-right: 4px;
 }
